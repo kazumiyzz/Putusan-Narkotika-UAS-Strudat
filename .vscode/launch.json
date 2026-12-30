@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Jalankan MainApp (Menu Interaktif)",
+            "request": "launch",
+            "mainClass": "com.umm.strudat.app.MainApp",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "type": "java",
+            "name": "Jalankan MainApp (Mode Demo Otomatis)",
+            "request": "launch",
+            "mainClass": "com.umm.strudat.app.MainApp",
+            "args": "--demo",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "type": "java",
+            "name": "Jalankan StandaloneTestRunner (Tanpa Maven)",
+            "request": "launch",
+            "mainClass": "com.umm.strudat.StandaloneTestRunner",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
